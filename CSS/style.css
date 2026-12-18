@@ -1,7 +1,7 @@
 :root {
 	--ink: #20352d;
 	--muted: #64736a;
-	--green: #488724;
+	--green: #477e3a;
 	--lime: #dce9b8;
 	--cream: #f7f6ef;
 	--white: #fff;
@@ -167,12 +167,12 @@ nav.menu ul li {
 }
 
 nav.menu ul li:hover {
-	background-color: #345c22;
-	background: #345c22;
+	background-color: #3d5838;
+	background: #3d5838;
 }
 
 nav.menu ul li:hover > a {
-	background-color: #345c22;
+	background-color: #3d5838;
 	color: #fff;
 }
 
@@ -202,7 +202,7 @@ li.dropdown {
 	width: max-content;
 	top: 100%;          /* Appare subito sotto il genitore */
   	left: 0;            /* Allineato a sinistra con il genitore */
-	background-color: #488724;
+	background-color: var(--green);
 	z-index: 20;
 }
 
@@ -212,8 +212,8 @@ li.dropdown {
 	text-decoration: none;
 	padding: 16px 8px;
 	text-align: left;
-	background-color: #6db648;
-	color: #20352d;
+	background-color: var(--green);
+	color: #fff;
 }
 
 .dropdown-submenu {
@@ -240,7 +240,7 @@ li.dropdown {
 	right: 100%;
 	min-width: 190px;
 	width: max-content;
-	background-color: #6db648;
+	background-color: var(--green);
 	z-index: 21;
 }
 
@@ -256,12 +256,12 @@ li.dropdown {
 .dropdown:hover .dropdown-content,
 .dropdown:focus-within .dropdown-content {
 	display: block;
-	background-color: #488724;
+	background-color: var(--green);
 	
 }
 
 .dropdown-content a:hover {
-	background-color: #345c22;
+	background-color: #3d5838;
 	color: #fff;
 }
 
@@ -509,6 +509,13 @@ h2 {
 	border-radius: 16px;
 }
 
+.content-category-1,
+.content-category-2,
+.content-category-3 {
+	background-color: var(--green);
+	color: #fff;
+}
+
 .content-category-1_sub1,
 .content-category-2_sub1,
 .content-category-3_sub1 {
@@ -667,8 +674,8 @@ article.myArticle p {
 	display: block;
 	padding: 8px 12px;
 	border-radius: 8px;
-	background: #6db648;
-	color: #20352d;
+	background: #D3E8DC;
+	color: var(--ink);
 }
 
 .icon {
