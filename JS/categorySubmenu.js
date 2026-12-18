@@ -32,7 +32,9 @@ const sottocategoriePerPagina = {
 };
 
 document.addEventListener('DOMContentLoaded', () => {
-    const sottocategorie = sottocategoriePerPagina[window.location.pathname];
+    const percorso = window.location.pathname.replace(/\/+$/, '');
+    const percorsoConEstensione = percorso.endsWith('.html') ? percorso : `${percorso}.html`;
+    const sottocategorie = sottocategoriePerPagina[percorso] || sottocategoriePerPagina[percorsoConEstensione];
     if (!sottocategorie) {
         return;
     }
