@@ -85,10 +85,19 @@ header {
 }
 
 .brand {
+	display: inline-flex;
+	align-items: center;
+	gap: 8px;
 	font-family: Verdana, Geneva, sans-serif;
 	font-size: 1.8rem;
 	font-weight: 700;
 	letter-spacing: -.06em;
+}
+
+.brand-logo {
+	width: 1em;
+	height: 1em;
+	flex: 0 0 1em;
 }
 
 .brand span {
