@@ -1,7 +1,7 @@
 :root {
 	--ink: #20352d;
 	--muted: #64736a;
-	--green: #376b50;
+	--green: #488724;
 	--lime: #dce9b8;
 	--cream: #f7f6ef;
 	--white: #fff;
@@ -163,17 +163,21 @@ nav.menu ul li {
 	padding: 0 4px;
 	margin: 0 4px 0 4px;
 	text-align: center;
-	background-color: #86c19f; 
+	background-color: var(--green);
 }
 
 nav.menu ul li:hover {
-	background-color: #86c19f;
-	background: #86c19f;
+	background-color: #345c22;
+	background: #345c22;
 }
 
 nav.menu ul li:hover > a {
-	background-color: #86c19f;
-	color: #20352d;
+	background-color: #345c22;
+	color: #fff;
+}
+
+nav.menu ul li > a {
+	color: #fff;
 }
 
 .dropdown-menu-title {
@@ -181,8 +185,9 @@ nav.menu ul li:hover > a {
 	padding: 16px 4px;
 	text-align: center;
 	text-decoration: none;
-	background-color: #86c19f; 
-	background: #86c19f;
+	background-color: var(--green);
+	background: var(--green);
+	color: #fff;
 }
 
 li.dropdown {
@@ -197,7 +202,7 @@ li.dropdown {
 	width: max-content;
 	top: 100%;          /* Appare subito sotto il genitore */
   	left: 0;            /* Allineato a sinistra con il genitore */
-	background-color: rgb(32, 53, 45, 0.85); /* #20352d */
+	background-color: #488724;
 	z-index: 20;
 }
 
@@ -207,7 +212,7 @@ li.dropdown {
 	text-decoration: none;
 	padding: 16px 8px;
 	text-align: left;
-	background-color: #7bc2b8; /* #7bc2b8 */
+	background-color: #6db648;
 	color: #20352d;
 }
 
@@ -235,7 +240,7 @@ li.dropdown {
 	right: 100%;
 	min-width: 190px;
 	width: max-content;
-	background-color: #7bc2b8;
+	background-color: #6db648;
 	z-index: 21;
 }
 
@@ -251,12 +256,13 @@ li.dropdown {
 .dropdown:hover .dropdown-content,
 .dropdown:focus-within .dropdown-content {
 	display: block;
-	background-color: #7bc2b8; /* #7bc2b8 */
+	background-color: #488724;
 	
 }
 
 .dropdown-content a:hover {
-	background-color: #f1f1f1;
+	background-color: #345c22;
+	color: #fff;
 }
 
 h1,
@@ -661,7 +667,8 @@ article.myArticle p {
 	display: block;
 	padding: 8px 12px;
 	border-radius: 8px;
-	background: #D3E8DC;
+	background: #6db648;
+	color: #20352d;
 }
 
 .icon {
